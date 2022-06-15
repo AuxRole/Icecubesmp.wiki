@@ -1,1 +1,1 @@
-Welcome to the Icecubesmp wiki!
+TEST
